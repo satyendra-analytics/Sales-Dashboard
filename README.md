@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that analyzes Superstore sales and profit across regions, states, product categories, customer segments, payment modes and shipping modes.
 
-![Dashboard Preview](images/dashboard.png)
+<img width="1323" height="746" alt="image" src="https://github.com/user-attachments/assets/341e0560-e6f0-4da9-a716-9dc035ed2134" />
 
 ## 🎯 Objective
 
